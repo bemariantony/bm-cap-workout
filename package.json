@@ -1,0 +1,12 @@
+{
+	"name": "bm-cap-workout",
+	"version": "1.0.0",
+	"description": "BM CAP Workout Project",
+	"devDependencies": {
+		"@sap/cds-dk": "9.8.1",
+		"@sap/cds-mtxs": "^3"
+	},
+	"workspaces": [
+		"mtx/sidecar"
+	]
+}
